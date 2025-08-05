@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>My test page</title>
+  </head>
+  <body>
+    <img src="images/unnamed_01.png" alt="A black hole" /><br>
+    <!-- headings -->
+    <h1>foo</h1>
+    <h2>bar</h2>
+    <h3>baz</h3>
+    <h4>bat</h4>
+    <p>riverrun past eve and adam</p>
+    <p>from swerve of shore to bend of bay</p>
+    <ul>
+      <li>foo</li>
+  </body>
+</html>
